@@ -1,0 +1,36 @@
+name: Generate contribution artwork
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 2 * * *'
+  push:
+    paths:
+      - '.github/workflows/contribution-art.yml'
+      - 'scripts/contribution_art.py'
+permissions:
+  contents: write
+concurrency:
+  group: contribution-art
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate artwork from public contribution data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python scripts/contribution_art.py
+      - name: Commit artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-arcade.svg assets/contribution-skyline.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh contribution artwork"
+            git push
+          fi
