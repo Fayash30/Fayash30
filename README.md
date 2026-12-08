@@ -65,10 +65,13 @@ Stateful, private-knowledge-first Agentic RAG with adaptive retrieval, persisten
 
 <div align="center">
 
-[Explore the contribution artwork workflow →](https://github.com/Fayash30/Fayash30/actions/workflows/contribution-art.yml)
+<img src="./assets/contribution-arcade.svg" width="100%" alt="Animated contribution arcade based on GitHub activity"/>
 
-<!-- Generated artwork will appear after the first successful workflow run. -->
-[Animated contribution map](./assets/contribution-arcade.svg) · [3D contribution skyline](./assets/contribution-skyline.svg)
+<img src="./assets/contribution-skyline.svg" width="100%" alt="3D skyline of daily GitHub contributions"/>
+
+<sub>Generated from GitHub contribution data · rolling year · refreshed daily</sub>
+
+[Artwork workflow ↗](https://github.com/Fayash30/Fayash30/actions/workflows/contribution-art.yml)
 
 </div>
 
