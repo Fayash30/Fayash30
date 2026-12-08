@@ -44,8 +44,6 @@ My experience evaluating AI systems drives my passion for engineering them. I bu
 
 Stateful, private-knowledge-first Agentic RAG with adaptive retrieval, persistent memory, evidence grading and controlled web fallback.
 
-<a href="https://github.com/Fayash30/Astrix_Agentic_Bot"><img src="https://raw.githubusercontent.com/Fayash30/Astrix_Agentic_Bot/main/docs/images/private-kb.png" width="85%" alt="Astrix application and execution trace"/></a>
-
 ![Agentic RAG](https://img.shields.io/badge/Agentic_RAG-7C3AED?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-059669?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-0891B2?style=flat-square) ![React](https://img.shields.io/badge/React-2563EB?style=flat-square)
 
 [![Source code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Fayash30/Astrix_Agentic_Bot) [![Live demo](https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge)](https://astrix-it-agent.onrender.com)
@@ -66,8 +64,6 @@ Stateful, private-knowledge-first Agentic RAG with adaptive retrieval, persisten
 <div align="center">
 
 <img src="./assets/contribution-arcade.svg" width="100%" alt="Animated contribution arcade based on GitHub activity"/>
-
-<img src="./assets/contribution-skyline.svg" width="100%" alt="3D skyline of daily GitHub contributions"/>
 
 <sub>Generated from GitHub contribution data · rolling year · refreshed daily</sub>
 
