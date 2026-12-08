@@ -1,34 +1,82 @@
-<h1 align="center">Hi there 👋, It's me Mohamed Fayash N</h1>
-<h3 align="center">Passionate Software Engineer</h3>
+<div align="center">
 
+<img src="./assets/profile-banner.svg" width="100%" alt="Mohamed Fayash N — AI engineering"/>
 
-Iam a software development enthusiast with a keen eye for problem-solving. Excited to leverage my technical skills and creativity in a collaborative environment. Seeking opportunities to contribute to exciting projects and further enhance my abilities within a dynamic team.
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedfayash) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Fayash30) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/21ita30)
 
+</div>
 
-- 🌱 I’m currently learning **Machine Learning**
+## ⚡ Behind the Code
 
-- 👯 I’m looking to collaborate on **Web Applications**
+<img align="right" width="190" alt="Developer at work" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 💬 Ask me about **Java**
+I'm Mohamed Fayash, an IT graduate working at **Turing**, specializing in LLM evaluation, model behavior and agentic workflows.
 
--☎️ Contact:
+My experience evaluating AI systems drives my passion for engineering them. I build intelligent applications with a focus on reasoning, retrieval and reliability.
 
-> [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white " />](www.linkedin.com/in/mohamedfayash)
+*From evaluating intelligence to engineering it.*
 
-<br/>
+<br clear="all"/>
 
-### Checkout:
+## 🧬 My Engineering DNA
 
-<p align="left" justify-content = "space-between">
-<a href="https://www.leetcode.com/21ita30" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="21ita30" height="30" width="40" />   </a><a href="https://auth.geeksforgeeks.org/user/21it8go0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="21it8go0" height="30" width="40" /></a>
-</p>
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a>  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+**Languages & Core**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=python,mysql,js" alt="Python, MySQL, JavaScript"/>
 
-### LeetCode Stats
+**AI & Agentic Systems**
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/21ita30?theme=dark&font=Lato&ext=heatmap)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain) ![LangGraph](https://img.shields.io/badge/LangGraph-7C3AED?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-0891B2?style=for-the-badge) ![LangSmith](https://img.shields.io/badge/LangSmith-EC4899?style=for-the-badge)
+
+**Development & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,postgres,docker,git,github" alt="FastAPI, React, PostgreSQL, Docker, Git, GitHub"/>
+
+</div>
+
+## 🚀 Featured Build
+
+<div align="center">
+
+<a href="https://github.com/Fayash30/Astrix_Agentic_Bot"><img src="./assets/astrix-banner.svg" width="100%" alt="Astrix — Enterprise IT Support Agent"/></a>
+
+Stateful, private-knowledge-first Agentic RAG with adaptive retrieval, persistent memory, evidence grading and controlled web fallback.
+
+![Agentic RAG](https://img.shields.io/badge/Agentic_RAG-7C3AED?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-059669?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-0891B2?style=flat-square) ![React](https://img.shields.io/badge/React-2563EB?style=flat-square)
+
+[![Source code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Fayash30/Astrix_Agentic_Bot) [![Live demo](https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge)](https://astrix-it-agent.onrender.com)
+
+</div>
+
+## 📡 GitHub Activity
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Fayash30&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=Fayash30&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fayash30&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository language distribution"/>
+
+</div>
+
+## 👾 Contribution Arcade
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fayash30&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="GitHub contribution activity"/>
+
+</div>
+
+## 🎯 Problem Solving
+
+<div align="center">
+
+[![LeetCode statistics](https://leetcard.jacoblin.cool/21ita30?theme=dark&amp;font=Lato&amp;ext=heatmap)](https://leetcode.com/21ita30)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:8b5cf6,100:22d3ee&amp;height=100&amp;section=footer" width="100%" alt="Gradient footer"/>
+
+**BUILD. BREAK. LEARN. REPEAT.**
+
+</div>
