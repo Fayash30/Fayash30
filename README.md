@@ -44,6 +44,8 @@ My experience evaluating AI systems drives my passion for engineering them. I bu
 
 Stateful, private-knowledge-first Agentic RAG with adaptive retrieval, persistent memory, evidence grading and controlled web fallback.
 
+<a href="https://github.com/Fayash30/Astrix_Agentic_Bot"><img src="https://raw.githubusercontent.com/Fayash30/Astrix_Agentic_Bot/main/docs/images/private-kb.png" width="85%" alt="Astrix application and execution trace"/></a>
+
 ![Agentic RAG](https://img.shields.io/badge/Agentic_RAG-7C3AED?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-059669?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-0891B2?style=flat-square) ![React](https://img.shields.io/badge/React-2563EB?style=flat-square)
 
 [![Source code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Fayash30/Astrix_Agentic_Bot) [![Live demo](https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge)](https://astrix-it-agent.onrender.com)
@@ -56,6 +58,17 @@ Stateful, private-knowledge-first Agentic RAG with adaptive retrieval, persisten
 
 <img width="65%" src="https://streak-stats.demolab.com?user=Fayash30&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
 
+
+</div>
+
+## 👾 Contribution Arcade
+
+<div align="center">
+
+[Explore the contribution artwork workflow →](https://github.com/Fayash30/Fayash30/actions/workflows/contribution-art.yml)
+
+<!-- Generated artwork will appear after the first successful workflow run. -->
+[Animated contribution map](./assets/contribution-arcade.svg) · [3D contribution skyline](./assets/contribution-skyline.svg)
 
 </div>
 
