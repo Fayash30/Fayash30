@@ -24,11 +24,11 @@ My experience evaluating AI systems drives my passion for engineering them. I bu
 
 **Languages & Core**
 
-<img src="https://skillicons.dev/icons?i=python,mysql,js" alt="Python, MySQL, JavaScript"/>
+<img src="https://skillicons.dev/icons?i=python,java,mysql,js" alt="Python, Java, MySQL, JavaScript"/>
 
 **AI & Agentic Systems**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain) ![LangGraph](https://img.shields.io/badge/LangGraph-7C3AED?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-0891B2?style=for-the-badge) ![LangSmith](https://img.shields.io/badge/LangSmith-EC4899?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain) ![LangGraph](https://img.shields.io/badge/LangGraph-7C3AED?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-0891B2?style=for-the-badge) ![LangSmith](https://img.shields.io/badge/LangSmith-EC4899?style=for-the-badge)
 
 **Development & Infrastructure**
 
@@ -54,26 +54,22 @@ Stateful, private-knowledge-first Agentic RAG with adaptive retrieval, persisten
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Fayash30&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics"/>
-<img width="48%" src="https://streak-stats.demolab.com?user=Fayash30&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=Fayash30&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fayash30&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository language distribution"/>
 
 </div>
 
-## 👾 Contribution Arcade
+## 🧪 Engineering Lab
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fayash30&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="GitHub contribution activity"/>
+| Project | Focus |
+| :--- | :--- |
+| [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain)](https://github.com/Fayash30/Langchain) | Chains, prompts & structured outputs |
+| [![LangGraph](https://img.shields.io/badge/Agentic_LangGraph-7C3AED?style=for-the-badge)](https://github.com/Fayash30/Agentic_Langgraph) | Stateful agents & conditional workflows |
+| [![RAG](https://img.shields.io/badge/Agentic_RAG-0891B2?style=for-the-badge)](https://github.com/Fayash30/Agentic_RAG) | Retrieval & grounded generation |
 
-</div>
-
-## 🎯 Problem Solving
-
-<div align="center">
-
-[![LeetCode statistics](https://leetcard.jacoblin.cool/21ita30?theme=dark&amp;font=Lato&amp;ext=heatmap)](https://leetcode.com/21ita30)
+[Explore all repositories →](https://github.com/Fayash30?tab=repositories)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:8b5cf6,100:22d3ee&amp;height=100&amp;section=footer" width="100%" alt="Gradient footer"/>
 
